@@ -1,0 +1,12 @@
+name: small_analytics
+version: "1.0.0"
+config-version: 2
+
+profile: small_analytics
+
+model-paths: ["models"]
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  small_analytics:
+    +materialized: view

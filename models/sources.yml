@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: events
+        description: Raw event data loaded from CSV.
+
+models:
+  - name: stg_events
+    description: Staging view over the raw events table.
